@@ -1,9 +1,22 @@
+# Build outputs
+**/build/
 *.iml
+
+# Gradle
 .gradle/
 /local.properties
+gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
 /.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Android
 .DS_Store
-/build/
 /captures
 .externalNativeBuild/
 .cxx/
@@ -15,8 +28,12 @@
 bin/
 gen/
 out/
-*.log
-Thumbs.db
+
+# Signing
 *.jks
 *.keystore
 release/
+
+# Logs
+*.log
+Thumbs.db
